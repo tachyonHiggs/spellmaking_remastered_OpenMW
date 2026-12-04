@@ -1,0 +1,3 @@
+PLAYER: scripts/spellmaking_remastered/player.lua
+GLOBAL: scripts/spellmaking_remastered/create.lua
+GLOBAL: scripts/spellmaking_remastered/settings_menu.lua

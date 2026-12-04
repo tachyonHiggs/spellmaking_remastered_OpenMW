@@ -1,0 +1,13 @@
+
+player->addspell "summon golden saint"
+player->addspell "Fleabite"
+player->addspell "Drain Block"
+player->addspell "Fleabite"
+player->addspell "Restore Agility"
+player->addspell "divine intervention"
+player->addspell "reflect"
+player->addspell "Balyna's Soothing Balm"
+player->addspell "Dire Weakness to Shock"
+player->addspell "Shock"
+
+player->additem "Gold_001" 1000
